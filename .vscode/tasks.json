@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "rename raw audio files",
+			"type": "shell",
+			"command": "chmod +x scripts/rename_raw_audio.sh && ./scripts/rename_raw_audio.sh",
+			"isBackground": false
+		}
+	]
+}
